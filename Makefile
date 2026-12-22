@@ -56,7 +56,7 @@ test:
 	@echo -e "\n"
 	docker run --rm --entrypoint bash '$(REPO_NAME)' -c 'php --version'
 	@echo -e "\n"
-	docker run --rm --entrypoint bash '$(REPO_NAME)' -c 'php8.4 --version'
+	docker run --rm --entrypoint bash '$(REPO_NAME)' -c 'php8.5 --version'
 	@echo -e "\n"
 	docker run --rm --entrypoint bash '$(REPO_NAME)' -c 'php -m | grep -i xdebug'
 	@echo -e "\n"
