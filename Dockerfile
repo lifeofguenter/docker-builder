@@ -4,10 +4,10 @@ ARG TARGETOS
 ARG TARGETARCH
 ARG DEBIAN_FRONTEND="noninteractive"
 ARG tfenv_version="3.2.2"
-ARG tfdocs_version="0.24.0"
-ARG packer_version="1.16.2"
-ARG mysql_version="8.4.13"
-ARG b2_version="5.0.2"
+ARG tfdocs_version="0.25.1"
+ARG packer_version="1.16.3"
+ARG mysql_version="8.4.13.1"
+ARG b2_version="5.0.4"
 ARG terratalk_version="0.5.1"
 ARG node_version="24"
 
@@ -168,7 +168,7 @@ RUN set -ex && \
 # It only installs when /usr/bin/php<version> is missing, so a version listed
 # below is a switch and a version that is not is a one-off install, exactly as
 # before. Note the order - the last version listed becomes the default `php`.
-ARG php_versions="8.4 8.5"
+ARG php_versions="8.5 8.6"
 
 RUN set -ex && \
     curl -fsSL -o /tmp/php-builder.sh \
